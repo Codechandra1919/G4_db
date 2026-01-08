@@ -1,0 +1,61 @@
+{
+  "Standardanalyse": [
+    {
+      "risiko_kennzahl_pro_segment": [
+        { "segment": "A", "wert": 20 },
+        { "segment": "B", "wert": 40 },
+        { "segment": "C", "wert": 60 },
+        { "segment": "D", "wert": 80 }
+      ]
+    },
+
+    {
+      "TopRisikoSegment": {
+        "segment": "D"
+      }
+    },
+
+    {
+      "überlastung_wahrscheinlichkeit": {
+        "value": 0.45
+      }
+    },
+
+    {
+      "Handlungsempfehlung": {
+        "text": "Lass alles sowie es ist es nicht unsere Problem!"
+      }
+    }
+  ],
+
+  "ErweiterteAnalyse": [
+    {
+      "risiko_kennzahl_pro_segment": [
+        { "segment": "A", "wert": 10 },
+        { "segment": "B", "wert": 30 },
+        { "segment": "C", "wert": 50 },
+        { "segment": "D", "wert": 70 }
+      ]
+    },
+
+    {
+      "TopRisikoSegment": {
+        "segment": "C"
+      }
+    },
+
+    {
+      "überlastung_wahrscheinlichkeit": {
+        "value": 0.15
+      }
+    },
+
+    {
+      "Handlungsempfehlung": {
+        "text": "Wir müssen alles neu kaufen!"
+      }
+    }
+  ]
+
+
+}
